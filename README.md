@@ -28,3 +28,13 @@ Visit my portfolio: https://vitin2212.github.io/
 Victor
 
 GitHub: https://github.com/vitin2212
+
+---
+
+## 📚 What I Learned
+
+- Designing modern music streaming interfaces.
+- Organizing UI components and sections.
+- Creating responsive layouts.
+- Applying CSS styling techniques.
+- Improving user experience through interface design.
