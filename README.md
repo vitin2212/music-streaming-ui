@@ -1,5 +1,9 @@
 # 🎵 Music Streaming UI
 
+## 📸 Preview
+
+![Music Streaming UI Preview](image.png)
+
 A music streaming interface project focused on creating a modern and intuitive user experience.
 
 ## ✨ Features
